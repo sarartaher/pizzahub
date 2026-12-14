@@ -28,7 +28,7 @@ export default function MyItems() {
                 <Link href={`/dashboard/vendor/items/${it.id}/edit`}><Button size="sm" variant="outline">Edit</Button></Link>
                 {it.status === "approved" && <Button size="sm" variant="outline" onClick={() => act(it.id, () => api(`/api/menu-items/${it.id}`, { method: "PATCH", body: { status: "inactive" } }), "Item paused")}>Pause</Button>}
                 {it.status === "inactive" && <Button size="sm" variant="outline" onClick={() => act(it.id, () => api(`/api/menu-items/${it.id}`, { method: "PATCH", body: { status: "approved" } }), "Item live again")}>Make active</Button>}
-                <Button size="sm" variant="outline" className="text-red-600 border-red-200" onClick={() => act(it.id, () => api(`/api/menu-items/${it.id}`, { method: "DELETE" }), "Item deleted")}>Delete</Button>}
+                <Button size="sm" variant="outline" className="text-red-600 border-red-200" onClick={() => act(it.id, () => api(`/api/menu-items/${it.id}`, { method: "DELETE" }), "Item deleted")}>Delete</Button>
               </div>
             </div>
           </Card>
