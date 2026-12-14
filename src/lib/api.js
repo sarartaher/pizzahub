@@ -1,4 +1,4 @@
-const BASE = process.env.NEXT_PUBLIC_SERVER_URL || "http://localhost:5000";
+const BASE = process.env.NEXT_PUBLIC_SERVER_URL || "https://pizzahub-backend-cyan.vercel.app";
 export async function api(path, { method = "GET", body, formData } = {}) {
   const headers = {};
   try { const t = localStorage.getItem("ph_token"); if (t) headers.Authorization = `Bearer ${t}`; } catch {}
