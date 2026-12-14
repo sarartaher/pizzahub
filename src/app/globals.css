@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-tomato: #c1272d;
+  --color-ember: #e85d1f;
+  --color-cream: #fff6e9;
+  --color-cocoa: #2b1710;
+  --color-cheese: #f2a81d;
+  --color-basil: #2f7d4f;
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-dm), system-ui, sans-serif;
+}
+html { scroll-behavior: smooth; }
+body { background: #fff6e9; color: #2b1710; font-family: var(--font-dm), system-ui, sans-serif; }
+.dark body, body.dark { background: #170b06; color: #fff1dd; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
